@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Школьный дневник — 6 класс</title>
+  <style>
+    body {
+      font-family: Inter, Arial, sans-serif;
+      margin: 20px;
+      background: #f7f9fc;
+      color: #111;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .week {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .col {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 0;
+      color: #0b69ff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+    }
+    th, td {
+      border: 1px solid #e6eef8;
+      padding: 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f3f7ff;
+      font-weight: 600;
+    }
+    td.hw {
+      color: #444;
+      font-style: italic;
+      width: 60%;
+    }
+    button {
+      display: block;
+      margin: 0 auto 20px;
+      padding: 10px 20px;
+      background: #0b69ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #094ecf;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Школьный дневник — 6 класс</h1>
+
+    <button id="toggleButton">Скрыть домашние задания</button>
+
+    <div class="week">
+      <div class="col">
+        <h2>Понедельник</h2>
+        <table>
+          <tr><th>№</th><th>Предмет</th><th class="hw-header">Домашнее задание</th></tr>
+          <tr><td>1</td><td>Ров</td><td class="hw">—</td></tr>
+          <tr><td>2</td><td>Английский</td><td class="hw"></td></tr>
+          <tr><td>3</td><td>Математика</td><td class="hw"></td></tr>
+          <tr><td>4</td><td>История</td><td class="hw"></td></tr>
+          <tr><td>5</td><td>Физкультура</td><td class="hw">—</td></tr>
+          <tr><td>6</td><td>Русский язык</td><td class="hw">3</td></tr>
+          <tr><td>7</td><td>Изо</td><td class="hw"></td></tr>
+        </table>
+
+        <h2>Вторник</h2>
+        <table>
+          <tr><th>№</th><th>Предмет</th><th class="hw-header">Домашнее задание</th></tr>
+          <tr><td>1</td><td>История</td><td class="hw">Подготовится к диктанту</td></tr>
+          <tr><td>2</td><td>Математика</td><td class="hw">№421-422</td></tr>
+          <tr><td>3</td><td>Труд</td><td class="hw">—</td></tr>
+          <tr><td>4</td><td>Труд</td><td class="hw">—</td></tr>
+          <tr><td>5</td><td>Русский язык</td><td class="hw">8</td></tr>
+          <tr><td>6</td><td>Литература</td><td class="hw">11-12 главу читать</td></tr>
+        </table>
+
+        <h2>Среда</h2>
+        <table>
+          <tr><th>№</th><th>Предмет</th><th class="hw-header">Домашнее задание</th></tr>
+          <tr><td>1</td><td>Биология</td><td class="hw">§5</td></tr>
+          <tr><td>2</td><td>Математика</td><td class="hw"></td></tr>
+          <tr><td>3</td><td>Мой город</td><td class="hw"></td></tr>
+          <tr><td>4</td><td>Русский язык</td><td class="hw"></td></tr>
+          <tr><td>5</td><td>История</td><td class="hw"></td></tr>
+          <tr><td>6</td><td>Физкультура</td><td class="hw"></td></tr>
+        </table>
+      </div>
+
+      <div class="col">
+        <h2>Четверг</h2>
+        <table>
+          <tr><th>№</th><th>Предмет</th><th class="hw-header">Домашнее задание</th></tr>
+          <tr><td>1</td><td>Чувашский язык</td><td class="hw">Учить слова</td></tr>
+          <tr><td>2</td><td>Математика</td><td class="hw"></td></tr>
+          <tr><td>3</td><td>Английский язык</td><td class="hw">подготовить сценку</td></tr>
+          <tr><td>4</td><td>Русский язык</td><td class="hw"></td></tr>
+          <tr><td>5</td><td>География</td><td class="hw">§33</td></tr>
+          <tr><td>6</td><td>Литература</td><td class="hw"></td></tr>
+        </table>
+
+        <h2>Пятница</h2>
+        <table>
+          <tr><th>№</th><th>Предмет</th><th class="hw-header">Домашнее задание</th></tr>
+          <tr><td>1</td><td>Математика</td><td class="hw"></td></tr>
+          <tr><td>2</td><td>Родной русский язык</td><td class="hw">—</td></tr>
+          <tr><td>3</td><td>Музыка</td><td class="hw">ы</td></tr>
+          <tr><td>4</td><td>Литература</td><td class="hw"></td></tr>
+          <tr><td>5</td><td>Английский язык</td><td class="hw">5</td></tr>
+          <tr><td>6</td><td>Русский язык</td><td class="hw"></td></tr>
+          <tr><td>7</td><td>Классный час</td><td class="hw"></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const toggleButton = document.getElementById('toggleButton');
+    let hidden = false;
+
+    toggleButton.addEventListener('click', () => {
+      const hwCells = document.querySelectorAll('.hw, .hw-header');
+      hwCells.forEach(cell => cell.classList.toggle('hidden'));
+      hidden = !hidden;
+      toggleButton.textContent = hidden
+        ? 'Показать домашние задания'
+        : 'Скрыть домашние задания';
+    });
+  </script>
+</body>
+</html>
